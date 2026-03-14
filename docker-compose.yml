@@ -1,0 +1,8 @@
+services:
+  x-api-mcp:
+    build: .
+    container_name: x-api-mcp-server
+    env_file:
+      - .env
+    stdin_open: true
+    restart: unless-stopped
